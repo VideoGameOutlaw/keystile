@@ -1,0 +1,1461 @@
+{
+ "oracle": "OpenSSL 3.6.3 9 Jun 2026 (Library: OpenSSL 3.6.3 9 Jun 2026)",
+ "cases": [
+  {
+   "id": "alg-rsa-sha256-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-rsa-sha256-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-rsa-sha256-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-rsa-sha384-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-rsa-sha384-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-rsa-sha384-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-rsa-sha512-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-rsa-sha512-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-rsa-sha512-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-pss-sha256-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-pss-sha256-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-pss-sha256-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-pss-sha384-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-pss-sha384-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-pss-sha384-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-pss-sha512-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-pss-sha512-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-pss-sha512-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-p256-sha256-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-p256-sha256-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-p256-sha256-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-p256-sha512-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-p256-sha512-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-p256-sha512-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-p384-sha384-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-p384-sha384-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-p384-sha384-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-p384-sha256-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-p384-sha256-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-p384-sha256-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-ed25519-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-ed25519-tampered",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "alg-ed25519-no-intermediate",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "alg-mixed-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "alg-mixed-missing-link",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "val-expired",
+   "keystile": false,
+   "keystile_code": "expired",
+   "openssl": false,
+   "openssl_error": "certificate has expired"
+  },
+  {
+   "id": "val-expired-earlier",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "val-not-after-instant",
+   "keystile": false,
+   "keystile_code": "expired",
+   "openssl": false,
+   "openssl_error": "certificate has expired"
+  },
+  {
+   "id": "val-not-after-plus-one",
+   "keystile": false,
+   "keystile_code": "expired",
+   "openssl": false,
+   "openssl_error": "certificate has expired"
+  },
+  {
+   "id": "val-future",
+   "keystile": false,
+   "keystile_code": "not-yet-valid",
+   "openssl": false,
+   "openssl_error": "certificate is not yet valid or the system clock is incorrect"
+  },
+  {
+   "id": "val-not-before-instant",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "val-generalizedtime",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "val-all-expired",
+   "keystile": false,
+   "keystile_code": "expired",
+   "openssl": false,
+   "openssl_error": "certificate has expired"
+  },
+  {
+   "id": "val-ca-expired",
+   "keystile": false,
+   "keystile_code": "expired",
+   "openssl": false,
+   "openssl_error": "certificate has expired"
+  },
+  {
+   "id": "val-root-expired",
+   "keystile": false,
+   "keystile_code": "expired",
+   "openssl": false,
+   "openssl_error": "certificate has expired"
+  },
+  {
+   "id": "bc-direct",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "bc-root-is-target",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "bc-wrong-root",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "bc-root-untrusted-in-pool",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "self-signed certificate in certificate chain"
+  },
+  {
+   "id": "bc-no-basic-constraints",
+   "keystile": false,
+   "keystile_code": "not-a-ca",
+   "openssl": false,
+   "openssl_error": "invalid CA certificate"
+  },
+  {
+   "id": "bc-ca-false",
+   "keystile": false,
+   "keystile_code": "not-a-ca",
+   "openssl": false,
+   "openssl_error": "invalid CA certificate"
+  },
+  {
+   "id": "bc-no-keycertsign",
+   "keystile": false,
+   "keystile_code": "key-usage",
+   "openssl": false,
+   "openssl_error": "invalid CA certificate"
+  },
+  {
+   "id": "bc-no-keyusage-ext",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "bc-bare-intermediate",
+   "keystile": false,
+   "keystile_code": "not-a-ca",
+   "openssl": false,
+   "openssl_error": "invalid CA certificate"
+  },
+  {
+   "id": "bc-bare-root",
+   "keystile": false,
+   "keystile_code": "not-a-ca",
+   "openssl": false,
+   "openssl_error": "invalid CA certificate"
+  },
+  {
+   "id": "pl-root0-leaf",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pl-root0-ca",
+   "keystile": false,
+   "keystile_code": "path-length",
+   "openssl": false,
+   "openssl_error": "path length constraint exceeded"
+  },
+  {
+   "id": "pl-ca0-leaf",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pl-ca0-sub",
+   "keystile": false,
+   "keystile_code": "path-length",
+   "openssl": false,
+   "openssl_error": "path length constraint exceeded"
+  },
+  {
+   "id": "pl-ca1-one-sub",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pl-ca1-two-subs",
+   "keystile": false,
+   "keystile_code": "path-length",
+   "openssl": false,
+   "openssl_error": "path length constraint exceeded"
+  },
+  {
+   "id": "pl-self-issued",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "ext-unknown-critical-leaf",
+   "keystile": false,
+   "keystile_code": "unknown-critical-extension",
+   "openssl": false,
+   "openssl_error": "unhandled critical extension"
+  },
+  {
+   "id": "ext-unknown-noncritical-leaf",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "ext-unknown-critical-ca",
+   "keystile": false,
+   "keystile_code": "unknown-critical-extension",
+   "openssl": false,
+   "openssl_error": "unhandled critical extension"
+  },
+  {
+   "id": "eku-server-as-sslserver",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "eku-server-as-sslclient",
+   "keystile": false,
+   "keystile_code": "purpose",
+   "openssl": false,
+   "openssl_error": "unsuitable certificate purpose"
+  },
+  {
+   "id": "eku-client-as-sslserver",
+   "keystile": false,
+   "keystile_code": "purpose",
+   "openssl": false,
+   "openssl_error": "unsuitable certificate purpose"
+  },
+  {
+   "id": "eku-client-as-sslclient",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "eku-both-as-sslserver",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "eku-both-as-sslclient",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "eku-none-as-sslserver",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "eku-none-as-sslclient",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "eku-client-no-purpose",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "eku-any-as-sslserver",
+   "keystile": false,
+   "keystile_code": "purpose",
+   "openssl": false,
+   "openssl_error": "unsuitable certificate purpose"
+  },
+  {
+   "id": "eku-keyusage-mismatch",
+   "keystile": false,
+   "keystile_code": "purpose",
+   "openssl": false,
+   "openssl_error": "unsuitable certificate purpose"
+  },
+  {
+   "id": "eku-ca-restricts",
+   "keystile": false,
+   "keystile_code": "purpose",
+   "openssl": false,
+   "openssl_error": "unsuitable certificate purpose"
+  },
+  {
+   "id": "eku-ca-restricts-no-purpose",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "eku-ca-any-as-sslserver",
+   "keystile": false,
+   "keystile_code": "purpose",
+   "openssl": false,
+   "openssl_error": "unsuitable certificate purpose"
+  },
+  {
+   "id": "eku-ca-any-no-purpose",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "eku-any-no-purpose",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dns-www",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dns-apex",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dns-upper",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dns-org",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-dns-excluded",
+   "keystile": false,
+   "keystile_code": "name-excluded",
+   "openssl": false,
+   "openssl_error": "excluded subtree violation"
+  },
+  {
+   "id": "nc-dns-suffix-trap",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-dns-two-names",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-dns-ip-unconstrained",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dns-cn-only",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-dns-cn-inside",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dns-cn-excluded",
+   "keystile": false,
+   "keystile_code": "name-excluded",
+   "openssl": false,
+   "openssl_error": "excluded subtree violation"
+  },
+  {
+   "id": "nc-dns-cn-not-a-host",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dns-cn-outside-with-san",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dns-wildcard-over-excluded",
+   "keystile": false,
+   "keystile_code": "name-excluded",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dns-wildcard-clear",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dot-sub",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dot-apex",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-ip-inside",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-ip-excluded",
+   "keystile": false,
+   "keystile_code": "name-excluded",
+   "openssl": false,
+   "openssl_error": "excluded subtree violation"
+  },
+  {
+   "id": "nc-ip-outside",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-ip-v6",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-ip6-inside",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-ip6-outside",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-email-host",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-email-subdomain",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-email-in-subject",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-email-dot-sub",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-email-dot-apex",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-email-box-excluded",
+   "keystile": false,
+   "keystile_code": "name-excluded",
+   "openssl": false,
+   "openssl_error": "excluded subtree violation"
+  },
+  {
+   "id": "nc-email-box-other",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-uri-inside",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-uri-outside",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-dn-inside",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dn-case",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-dn-outside",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-dn-excluded",
+   "keystile": false,
+   "keystile_code": "name-excluded",
+   "openssl": false,
+   "openssl_error": "excluded subtree violation"
+  },
+  {
+   "id": "nc-self-issued-exempt",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-nested-inside",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-nested-outer-only",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-nested-disjoint",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "nc-root-inside",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "nc-root-outside",
+   "keystile": false,
+   "keystile_code": "name-not-permitted",
+   "openssl": false,
+   "openssl_error": "permitted subtree violation"
+  },
+  {
+   "id": "pol-plain",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-p1-explicit",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-p2-explicit",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-p2-not-explicit",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-explicit-any-user",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-two-user-policies",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-qualifier",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-leaf-outside-ca",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-leaf-outside-ca-lax",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-ca-without-policies",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-ca-without-policies-lax",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-require-explicit-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-require-explicit-wrong",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-require-explicit-none",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-require-skip2-short",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-require-skip2-long",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-leaf-requires-explicit",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-any-explicit",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-any-inhibited",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-leaf-any",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-leaf-any-inhibited",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-leaf-any-user-p2",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-inhibit-any-ext-0",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-inhibit-any-ext-1",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-inhibit-any-self-issued",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-map-user-p1",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-map-user-p2",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-map-inhibited",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-map-inhibited-lax",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-map-unmapped-below",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-inhibit-mapping-ext",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-map-from-any",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-map-from-any-user-p2",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": false,
+   "openssl_error": "no explicit policy"
+  },
+  {
+   "id": "pol-map-from-any-inhibit-any",
+   "keystile": false,
+   "keystile_code": "no-explicit-policy",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-map-two-targets",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pol-anchor-policies-ignored",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "crl-good",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "crl-revoked-keyCompromise",
+   "keystile": false,
+   "keystile_code": "revoked",
+   "openssl": false,
+   "openssl_error": "certificate revoked"
+  },
+  {
+   "id": "crl-revoked-superseded",
+   "keystile": false,
+   "keystile_code": "revoked",
+   "openssl": false,
+   "openssl_error": "certificate revoked"
+  },
+  {
+   "id": "crl-revoked-certificateHold",
+   "keystile": false,
+   "keystile_code": "revoked",
+   "openssl": false,
+   "openssl_error": "certificate revoked"
+  },
+  {
+   "id": "crl-revoked-cessationOfOperation",
+   "keystile": false,
+   "keystile_code": "revoked",
+   "openssl": false,
+   "openssl_error": "certificate revoked"
+  },
+  {
+   "id": "crl-revoked-affiliationChanged",
+   "keystile": false,
+   "keystile_code": "revoked",
+   "openssl": false,
+   "openssl_error": "certificate revoked"
+  },
+  {
+   "id": "crl-revoked-unspecified",
+   "keystile": false,
+   "keystile_code": "revoked",
+   "openssl": false,
+   "openssl_error": "certificate revoked"
+  },
+  {
+   "id": "crl-revoked-not-checked",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "crl-missing",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "unable to get certificate CRL"
+  },
+  {
+   "id": "crl-wrong-issuer",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "unable to get certificate CRL"
+  },
+  {
+   "id": "crl-chain-missing-ca-crl",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "unable to get certificate CRL"
+  },
+  {
+   "id": "crl-chain-good",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "crl-ca-revoked-leaf-only",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "crl-ca-revoked-chain",
+   "keystile": false,
+   "keystile_code": "revoked",
+   "openssl": false,
+   "openssl_error": "certificate revoked"
+  },
+  {
+   "id": "crl-expired",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "CRL has expired"
+  },
+  {
+   "id": "crl-not-yet-valid",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "CRL is not yet valid"
+  },
+  {
+   "id": "crl-next-update-instant",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "CRL has expired"
+  },
+  {
+   "id": "crl-next-update-minus-one",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "crl-this-update-instant",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "crl-bad-signature",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "CRL signature failure"
+  },
+  {
+   "id": "crl-unknown-critical-ext",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "unhandled critical CRL extension"
+  },
+  {
+   "id": "crl-idp-onlyuser-leaf",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "crl-idp-onlyca-leaf",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "different CRL scope"
+  },
+  {
+   "id": "crl-idp-onlyuser-ca",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "different CRL scope"
+  },
+  {
+   "id": "crl-idp-some-reasons",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "unable to get certificate CRL"
+  },
+  {
+   "id": "crl-idp-dp-match",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "crl-idp-dp-mismatch",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "different CRL scope"
+  },
+  {
+   "id": "crl-idp-dp-absent",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "different CRL scope"
+  },
+  {
+   "id": "crl-issuer-lacks-crlsign",
+   "keystile": false,
+   "keystile_code": "no-crl",
+   "openssl": false,
+   "openssl_error": "key usage does not include CRL signing"
+  },
+  {
+   "id": "crl-rsa-revoked",
+   "keystile": false,
+   "keystile_code": "revoked",
+   "openssl": false,
+   "openssl_error": "certificate revoked"
+  },
+  {
+   "id": "crl-ed25519-good",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pb-expired-twin-first",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pb-expired-twin-only",
+   "keystile": false,
+   "keystile_code": "expired",
+   "openssl": false,
+   "openssl_error": "certificate has expired"
+  },
+  {
+   "id": "pb-loop",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "pb-loop-only",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "pb-two-anchors",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "pb-two-anchors-trusted-first",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pb-anchor-not-self-signed",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get issuer certificate"
+  },
+  {
+   "id": "pb-anchor-intermediates-and-root",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pb-leaf-is-anchor",
+   "keystile": false,
+   "keystile_code": "no-path",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "pb-same-name-keyid",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pb-same-name-no-keyid",
+   "keystile": false,
+   "keystile_code": "signature",
+   "openssl": false,
+   "openssl_error": "certificate signature failure"
+  },
+  {
+   "id": "pb-same-name-no-keyid-right-first",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pb-aki-mismatch",
+   "keystile": false,
+   "keystile_code": "key-identifier",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "pb-aki-issuer-serial-ok",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pb-aki-issuer-serial-other",
+   "keystile": false,
+   "keystile_code": "key-identifier",
+   "openssl": false,
+   "openssl_error": "unable to get local issuer certificate"
+  },
+  {
+   "id": "pb-backtrack",
+   "keystile": false,
+   "keystile_code": "name-excluded",
+   "openssl": false,
+   "openssl_error": "excluded subtree violation"
+  },
+  {
+   "id": "pb-backtrack-good-first",
+   "keystile": true,
+   "keystile_code": "ok",
+   "openssl": true,
+   "openssl_error": "ok"
+  },
+  {
+   "id": "pb-backtrack-only-bad",
+   "keystile": false,
+   "keystile_code": "name-excluded",
+   "openssl": false,
+   "openssl_error": "excluded subtree violation"
+  }
+ ]
+}

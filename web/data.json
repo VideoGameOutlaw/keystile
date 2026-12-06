@@ -1,0 +1,1764 @@
+{
+ "examples": [
+  {
+   "about": "P1 mapped to P2; user asks for P1",
+   "at": 1798761600,
+   "authority_policies": [
+    "1.3.6.1.4.1.55555.1.2"
+   ],
+   "flags": {
+    "explicit_policy": true,
+    "policy": [
+     "1.3.6.1.4.1.55555.1.1"
+    ]
+   },
+   "id": "pol-map-user-p1",
+   "path": [
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "79de80c7e366d3a581cad256c3dc325d03d1003d"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "trust anchor",
+     "self_issued": true,
+     "serial": "1097",
+     "sha256": "f04e7ee783380708435757d3ab84d1625911155bb5a74506f24615351fe0728c",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 4,
+      "max_path_length": 3,
+      "policy_mapping": 4
+     },
+     "subject": "O=Keystile Corpus, CN=pol-root",
+     "tree_after": {
+      "children": [],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "51693babdb25f982cdd3d182d3b94752a4b38c89"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 79de80c7e366d3a581cad256c3dc325d03d1003d"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "1.3.6.1.4.1.55555.1.1"
+      },
+      {
+       "critical": false,
+       "name": "policyMappings",
+       "value": "1.3.6.1.4.1.55555.1.1 -> 1.3.6.1.4.1.55555.1.2"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "10b2",
+     "sha256": "621616a507e3dc0e676a86ae9510db7d6cd89ca97b09922145185fbc3d2432bb",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 3,
+      "max_path_length": 2,
+      "policy_mapping": 3
+     },
+     "subject": "O=Keystile Corpus, CN=pol-ca-map",
+     "tree_after": {
+      "children": [
+       {
+        "children": [],
+        "depth": 1,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.2"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "949f756412716bc63f16320b0af3e464ec29998d"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 51693babdb25f982cdd3d182d3b94752a4b38c89"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "1.3.6.1.4.1.55555.1.2"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-ca-map",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "10b3",
+     "sha256": "ede5d3a73dd73d561f1578f580a65f17774c0ce311f6b2ab04163334b8289719",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pol-sub-p2",
+     "tree_after": {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [],
+          "depth": 2,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.2"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.2",
+          "qualifiers": []
+         }
+        ],
+        "depth": 1,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.2"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": false,
+     "extensions": [
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "ced0871ea20e91af662f63591b37554670675aaf"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 949f756412716bc63f16320b0af3e464ec29998d"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "1.3.6.1.4.1.55555.1.2"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-sub-p2",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "target",
+     "self_issued": false,
+     "serial": "10b4",
+     "sha256": "3c7ccc5c876d7dcd600d35877f46a4e7e5518bf59985d97aae28bd7c4a308803",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pol-leaf-p2",
+     "tree_after": {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [
+           {
+            "children": [],
+            "depth": 3,
+            "expected": [
+             "1.3.6.1.4.1.55555.1.2"
+            ],
+            "policy": "1.3.6.1.4.1.55555.1.2",
+            "qualifiers": []
+           }
+          ],
+          "depth": 2,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.2"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.2",
+          "qualifiers": []
+         }
+        ],
+        "depth": 1,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.2"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    }
+   ],
+   "policy_tree": {
+    "children": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [],
+          "depth": 3,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.2"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.2",
+          "qualifiers": []
+         }
+        ],
+        "depth": 2,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.2"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.2",
+        "qualifiers": []
+       }
+      ],
+      "depth": 1,
+      "expected": [
+       "1.3.6.1.4.1.55555.1.2"
+      ],
+      "policy": "1.3.6.1.4.1.55555.1.1",
+      "qualifiers": []
+     }
+    ],
+    "depth": 0,
+    "expected": [
+     "2.5.29.32.0"
+    ],
+    "policy": "2.5.29.32.0",
+    "qualifiers": []
+   },
+   "text": "The first CA asserts policy P1 and maps it to P2, the policy its subordinate uses. The tree keeps P1 as the valid policy in the user's domain while expecting P2 below.",
+   "title": "Policy mapping",
+   "user_policies": [
+    "1.3.6.1.4.1.55555.1.2"
+   ]
+  },
+  {
+   "about": "P1 mapped to both P2 and P3; leaf has P3",
+   "at": 1798761600,
+   "authority_policies": [
+    "1.3.6.1.4.1.55555.1.3"
+   ],
+   "flags": {
+    "explicit_policy": true,
+    "policy": [
+     "1.3.6.1.4.1.55555.1.1"
+    ]
+   },
+   "id": "pol-map-two-targets",
+   "path": [
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "79de80c7e366d3a581cad256c3dc325d03d1003d"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "trust anchor",
+     "self_issued": true,
+     "serial": "1097",
+     "sha256": "f04e7ee783380708435757d3ab84d1625911155bb5a74506f24615351fe0728c",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 4,
+      "max_path_length": 3,
+      "policy_mapping": 4
+     },
+     "subject": "O=Keystile Corpus, CN=pol-root",
+     "tree_after": {
+      "children": [],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "af458b918c9e70f771544c457969551aa62e9c56"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 79de80c7e366d3a581cad256c3dc325d03d1003d"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "1.3.6.1.4.1.55555.1.1"
+      },
+      {
+       "critical": false,
+       "name": "policyMappings",
+       "value": "1.3.6.1.4.1.55555.1.1 -> 1.3.6.1.4.1.55555.1.2, 1.3.6.1.4.1.55555.1.1 -> 1.3.6.1.4.1.55555.1.3"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "10be",
+     "sha256": "2cd1c21eb9f76fec1a1ba07be2fa77039897e699ef7b2235e53e3505fc5a2665",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 3,
+      "max_path_length": 2,
+      "policy_mapping": 3
+     },
+     "subject": "O=Keystile Corpus, CN=pol-ca-map-multi",
+     "tree_after": {
+      "children": [
+       {
+        "children": [],
+        "depth": 1,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.2",
+         "1.3.6.1.4.1.55555.1.3"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "a5b04bad202791e4d9b241b625fc48489b762159"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid af458b918c9e70f771544c457969551aa62e9c56"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "1.3.6.1.4.1.55555.1.2, 1.3.6.1.4.1.55555.1.3"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-ca-map-multi",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "10bf",
+     "sha256": "22be8b7e5b5ab1b561f9f63dbb726e7fd4d670b38c120269feb49290d1a324e9",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pol-sub-p2p3",
+     "tree_after": {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [],
+          "depth": 2,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.2"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.2",
+          "qualifiers": []
+         },
+         {
+          "children": [],
+          "depth": 2,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.3"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.3",
+          "qualifiers": []
+         }
+        ],
+        "depth": 1,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.2",
+         "1.3.6.1.4.1.55555.1.3"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": false,
+     "extensions": [
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "2860bf22b26c45d59a8f96b6b98d99e3908c3ad1"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid a5b04bad202791e4d9b241b625fc48489b762159"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "1.3.6.1.4.1.55555.1.3"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-sub-p2p3",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "target",
+     "self_issued": false,
+     "serial": "10c0",
+     "sha256": "d95ef0828207c899f115d3e84ff5397c2286ecce1f607d90f08e4cb0df7263da",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pol-leaf-p3",
+     "tree_after": {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [
+           {
+            "children": [],
+            "depth": 3,
+            "expected": [
+             "1.3.6.1.4.1.55555.1.3"
+            ],
+            "policy": "1.3.6.1.4.1.55555.1.3",
+            "qualifiers": []
+           }
+          ],
+          "depth": 2,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.3"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.3",
+          "qualifiers": []
+         }
+        ],
+        "depth": 1,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.2",
+         "1.3.6.1.4.1.55555.1.3"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    }
+   ],
+   "policy_tree": {
+    "children": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [],
+          "depth": 3,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.3"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.3",
+          "qualifiers": []
+         }
+        ],
+        "depth": 2,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.3"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.3",
+        "qualifiers": []
+       }
+      ],
+      "depth": 1,
+      "expected": [
+       "1.3.6.1.4.1.55555.1.2",
+       "1.3.6.1.4.1.55555.1.3"
+      ],
+      "policy": "1.3.6.1.4.1.55555.1.1",
+      "qualifiers": []
+     }
+    ],
+    "depth": 0,
+    "expected": [
+     "2.5.29.32.0"
+    ],
+    "policy": "2.5.29.32.0",
+    "qualifiers": []
+   },
+   "text": "P1 is mapped to both P2 and P3. The subordinate CA asserts both, the leaf only P3, so the P2 branch is pruned.",
+   "title": "One policy, two targets",
+   "user_policies": [
+    "1.3.6.1.4.1.55555.1.3"
+   ]
+  },
+  {
+   "about": "CA asserts anyPolicy, leaf P1",
+   "at": 1798761600,
+   "authority_policies": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "flags": {
+    "explicit_policy": true,
+    "policy": [
+     "1.3.6.1.4.1.55555.1.1"
+    ]
+   },
+   "id": "pol-any-explicit",
+   "path": [
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "79de80c7e366d3a581cad256c3dc325d03d1003d"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "trust anchor",
+     "self_issued": true,
+     "serial": "1097",
+     "sha256": "f04e7ee783380708435757d3ab84d1625911155bb5a74506f24615351fe0728c",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 3,
+      "max_path_length": 2,
+      "policy_mapping": 3
+     },
+     "subject": "O=Keystile Corpus, CN=pol-root",
+     "tree_after": {
+      "children": [],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "b7e00ed2f71091bd0fb5fc206eeb158969582d86"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 79de80c7e366d3a581cad256c3dc325d03d1003d"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "anyPolicy"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "10a7",
+     "sha256": "3bb985d726ad096038d869701b1a983dbd1d6fa8be8dad44d97a0b7d27ca60ad",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pol-ca-any",
+     "tree_after": {
+      "children": [
+       {
+        "children": [],
+        "depth": 1,
+        "expected": [
+         "2.5.29.32.0"
+        ],
+        "policy": "2.5.29.32.0",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": false,
+     "extensions": [
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "39c17e4466bf5bc569dec27620a6c3fb651fa996"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid b7e00ed2f71091bd0fb5fc206eeb158969582d86"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "1.3.6.1.4.1.55555.1.1"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-ca-any",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "target",
+     "self_issued": false,
+     "serial": "10a8",
+     "sha256": "5fe6361c8f66b19286ea436dcf99c88c5fc99705cd23343a402e1d7d262e9926",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pol-leaf-under-any",
+     "tree_after": {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [],
+          "depth": 2,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.1"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.1",
+          "qualifiers": []
+         }
+        ],
+        "depth": 1,
+        "expected": [
+         "2.5.29.32.0"
+        ],
+        "policy": "2.5.29.32.0",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    }
+   ],
+   "policy_tree": {
+    "children": [
+     {
+      "children": [
+       {
+        "children": [],
+        "depth": 2,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.1"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 1,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     }
+    ],
+    "depth": 0,
+    "expected": [
+     "2.5.29.32.0"
+    ],
+    "policy": "2.5.29.32.0",
+    "qualifiers": []
+   },
+   "text": "The CA asserts anyPolicy, so the leaf's P1 hangs below an anyPolicy node.",
+   "title": "anyPolicy in a CA",
+   "user_policies": [
+    "1.3.6.1.4.1.55555.1.1"
+   ]
+  },
+  {
+   "about": "inhibitAnyPolicy 1, then a CA asserting anyPolicy",
+   "at": 1798761600,
+   "authority_policies": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "flags": {
+    "explicit_policy": true,
+    "policy": [
+     "1.3.6.1.4.1.55555.1.1"
+    ]
+   },
+   "id": "pol-inhibit-any-ext-1",
+   "path": [
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "79de80c7e366d3a581cad256c3dc325d03d1003d"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "trust anchor",
+     "self_issued": true,
+     "serial": "1097",
+     "sha256": "f04e7ee783380708435757d3ab84d1625911155bb5a74506f24615351fe0728c",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 4,
+      "max_path_length": 3,
+      "policy_mapping": 4
+     },
+     "subject": "O=Keystile Corpus, CN=pol-root",
+     "tree_after": {
+      "children": [],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "3c9c64ea0f81ec4db1d93b01d5c35e6ee43f966d"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 79de80c7e366d3a581cad256c3dc325d03d1003d"
+      },
+      {
+       "critical": true,
+       "name": "inhibitAnyPolicy",
+       "value": "skipCerts=1"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "1.3.6.1.4.1.55555.1.1"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "10ad",
+     "sha256": "b2454a52a446c2adaa4a291ffc869869dcad9a9f1c67c24734c3ab91f451e57c",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 1,
+      "max_path_length": 2,
+      "policy_mapping": 3
+     },
+     "subject": "O=Keystile Corpus, CN=pol-ca-inhibit1",
+     "tree_after": {
+      "children": [
+       {
+        "children": [],
+        "depth": 1,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.1"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "4fe3cca20d2a810039220e4692971fcf12f38ad6"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 3c9c64ea0f81ec4db1d93b01d5c35e6ee43f966d"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "anyPolicy"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-ca-inhibit1",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "10ae",
+     "sha256": "8ba10709c1f4a026620327f88124675d836b688d298df2cca14ad0432776b53c",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 0,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pol-sub-any-under-inhibit1",
+     "tree_after": {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [],
+          "depth": 2,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.1"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.1",
+          "qualifiers": []
+         }
+        ],
+        "depth": 1,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.1"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": false,
+     "extensions": [
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "274a0c757d5759c125deff130b7658725ca22c57"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 4fe3cca20d2a810039220e4692971fcf12f38ad6"
+      },
+      {
+       "critical": false,
+       "name": "certificatePolicies",
+       "value": "1.3.6.1.4.1.55555.1.1"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pol-sub-any-under-inhibit1",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "target",
+     "self_issued": false,
+     "serial": "10af",
+     "sha256": "6b361d83c97b55721636cffbac127081f52b977efc24359aeb0f6ddf01407331",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 0,
+      "inhibit_any_policy": 0,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pol-leaf-inhibit1",
+     "tree_after": {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [
+           {
+            "children": [],
+            "depth": 3,
+            "expected": [
+             "1.3.6.1.4.1.55555.1.1"
+            ],
+            "policy": "1.3.6.1.4.1.55555.1.1",
+            "qualifiers": []
+           }
+          ],
+          "depth": 2,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.1"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.1",
+          "qualifiers": []
+         }
+        ],
+        "depth": 1,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.1"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    }
+   ],
+   "policy_tree": {
+    "children": [
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "children": [],
+          "depth": 3,
+          "expected": [
+           "1.3.6.1.4.1.55555.1.1"
+          ],
+          "policy": "1.3.6.1.4.1.55555.1.1",
+          "qualifiers": []
+         }
+        ],
+        "depth": 2,
+        "expected": [
+         "1.3.6.1.4.1.55555.1.1"
+        ],
+        "policy": "1.3.6.1.4.1.55555.1.1",
+        "qualifiers": []
+       }
+      ],
+      "depth": 1,
+      "expected": [
+       "1.3.6.1.4.1.55555.1.1"
+      ],
+      "policy": "1.3.6.1.4.1.55555.1.1",
+      "qualifiers": []
+     }
+    ],
+    "depth": 0,
+    "expected": [
+     "2.5.29.32.0"
+    ],
+    "policy": "2.5.29.32.0",
+    "qualifiers": []
+   },
+   "text": "inhibitAnyPolicy 1 lets one more certificate use anyPolicy. Watch the counter reach zero.",
+   "title": "inhibitAnyPolicy counting down",
+   "user_policies": [
+    "1.3.6.1.4.1.55555.1.1"
+   ]
+  },
+  {
+   "about": "two CAs narrow the DNS subtree; name inside both",
+   "at": 1798761600,
+   "authority_policies": [],
+   "flags": {},
+   "id": "nc-nested-inside",
+   "path": [
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "11148755c6b7d4814c38fc3ff0f0096306572a6e"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=nc-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "trust anchor",
+     "self_issued": true,
+     "serial": "105e",
+     "sha256": "4db1fdc24a0582c1af3b629df847c1edd9173e285cb91a0112673be4705f0dc4",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 4,
+      "inhibit_any_policy": 4,
+      "max_path_length": 3,
+      "policy_mapping": 4
+     },
+     "subject": "O=Keystile Corpus, CN=nc-root",
+     "tree_after": {
+      "children": [],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "9567f5d9557294a6a9e38a9fe52b0fedd925eeef"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 11148755c6b7d4814c38fc3ff0f0096306572a6e"
+      },
+      {
+       "critical": true,
+       "name": "nameConstraints",
+       "value": "permitted dns:example.com; excluded dns:bad.example.com"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=nc-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "105f",
+     "sha256": "d716224879008cb4b117ed705a937ae6ba03b883f26b743c23eae7a2b11054bb",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 3,
+      "inhibit_any_policy": 3,
+      "max_path_length": 2,
+      "policy_mapping": 3
+     },
+     "subject": "O=Keystile Corpus, CN=nc-ca-dns",
+     "tree_after": null,
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "936e888e6176e4aad8c97ce0cce8c06a802aec09"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 9567f5d9557294a6a9e38a9fe52b0fedd925eeef"
+      },
+      {
+       "critical": true,
+       "name": "nameConstraints",
+       "value": "permitted dns:a.example.com"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=nc-ca-dns",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "108e",
+     "sha256": "6434ffa9e1b67501058decb4f97a48767d193cd6c1895863319cf1c4eae68c0a",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 2,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=nc-sub-narrow",
+     "tree_after": null,
+     "version": 3
+    },
+    {
+     "ca": false,
+     "extensions": [
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "4b9a2ff72792949dbdde15a91b2233c1b6de56d8"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 936e888e6176e4aad8c97ce0cce8c06a802aec09"
+      },
+      {
+       "critical": false,
+       "name": "subjectAltName",
+       "value": "dns:x.a.example.com"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=nc-sub-narrow",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "target",
+     "self_issued": false,
+     "serial": "108f",
+     "sha256": "1a6d377580ddfcc1b18152188557fc3b6e29d1839f4de1e47221a2a880a40721",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 1,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=nc-leaf-nested-in",
+     "tree_after": null,
+     "version": 3
+    }
+   ],
+   "policy_tree": null,
+   "text": "Two CAs each narrow the permitted DNS subtree. The leaf name lies inside both. No certificate carries policies, so the policy tree is empty.",
+   "title": "Nested name constraints",
+   "user_policies": []
+  },
+  {
+   "about": "expired and current certificates for the same CA key; expired listed first",
+   "at": 1798761600,
+   "authority_policies": [],
+   "flags": {},
+   "id": "pb-expired-twin-first",
+   "path": [
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "58815178dca8d28d85f12fe8d5c829fc30b4c02f"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pb-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "trust anchor",
+     "self_issued": true,
+     "serial": "10d7",
+     "sha256": "cf6a1b192c5bb3b51830f6436cc5fec59000d7c6942f8a0ccba226b1b77b983e",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 3,
+      "inhibit_any_policy": 3,
+      "max_path_length": 2,
+      "policy_mapping": 3
+     },
+     "subject": "O=Keystile Corpus, CN=pb-root",
+     "tree_after": {
+      "children": [],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "24881dcf4f72a680af99fc4797ac5cdbee4c154a"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 58815178dca8d28d85f12fe8d5c829fc30b4c02f"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pb-root",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "10d9",
+     "sha256": "6992437865a241f562f1e964eb814cf3698c41eee8ce9a971b61b468ffd24662",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 2,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pb-ca",
+     "tree_after": null,
+     "version": 3
+    },
+    {
+     "ca": false,
+     "extensions": [
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "d5f0207ab2002865453cec4e7d0b5c8688c60db7"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 24881dcf4f72a680af99fc4797ac5cdbee4c154a"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=pb-ca",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "target",
+     "self_issued": false,
+     "serial": "10da",
+     "sha256": "cf3239450b3e2c1e7f01e0b672d47dec2bd55e1becb8240bd4bddb913e5dbc14",
+     "signature": "ecdsa-with-SHA256",
+     "state": {
+      "explicit_policy": 1,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=pb-leaf",
+     "tree_after": null,
+     "version": 3
+    }
+   ],
+   "policy_tree": null,
+   "text": "An expired and a current certificate exist for the same CA name and key. The expired one is listed first, and the builder takes the one that is valid at the validation time.",
+   "title": "Two certificates for one CA",
+   "user_policies": []
+  },
+  {
+   "about": "RSA root, P-384 CA, Ed25519 CA, P-256 leaf",
+   "at": 1798761600,
+   "authority_policies": [],
+   "flags": {},
+   "id": "alg-mixed-ok",
+   "path": [
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "59e1178b2803bdbccce99722dbd0cd229e113fe8"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=alg-mixed-root",
+     "key": "RSA 2048",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "trust anchor",
+     "self_issued": true,
+     "serial": "1022",
+     "sha256": "96063dbbb4915c3fb6f4ac351562e190f7db1600d84835f1bd6cf04653e2c663",
+     "signature": "sha256WithRSAEncryption",
+     "state": {
+      "explicit_policy": 4,
+      "inhibit_any_policy": 4,
+      "max_path_length": 3,
+      "policy_mapping": 4
+     },
+     "subject": "O=Keystile Corpus, CN=alg-mixed-root",
+     "tree_after": {
+      "children": [],
+      "depth": 0,
+      "expected": [
+       "2.5.29.32.0"
+      ],
+      "policy": "2.5.29.32.0",
+      "qualifiers": []
+     },
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "aad19405e35f5cffcc498c9b4489868f72180f2a"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid 59e1178b2803bdbccce99722dbd0cd229e113fe8"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=alg-mixed-root",
+     "key": "EC P-384",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "1023",
+     "sha256": "51076668aa4b17150fbd6a48edd1da3acecb4e0a4e57aee4e6b56346386f3446",
+     "signature": "sha256WithRSAEncryption",
+     "state": {
+      "explicit_policy": 3,
+      "inhibit_any_policy": 3,
+      "max_path_length": 2,
+      "policy_mapping": 3
+     },
+     "subject": "O=Keystile Corpus, CN=alg-mixed-ca1",
+     "tree_after": null,
+     "version": 3
+    },
+    {
+     "ca": true,
+     "extensions": [
+      {
+       "critical": true,
+       "name": "basicConstraints",
+       "value": "CA=yes"
+      },
+      {
+       "critical": true,
+       "name": "keyUsage",
+       "value": "keyCertSign, cRLSign"
+      },
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "a5a8429399ee3949899dffc1551ad6fcd633ab77"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid aad19405e35f5cffcc498c9b4489868f72180f2a"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=alg-mixed-ca1",
+     "key": "Ed25519",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "intermediate",
+     "self_issued": false,
+     "serial": "1024",
+     "sha256": "8261bc60e85575fb70ae589745f7d25609a0ef9e11f777a0c502ca2c36bc3d35",
+     "signature": "ecdsa-with-SHA384",
+     "state": {
+      "explicit_policy": 2,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=alg-mixed-ca2",
+     "tree_after": null,
+     "version": 3
+    },
+    {
+     "ca": false,
+     "extensions": [
+      {
+       "critical": false,
+       "name": "subjectKeyIdentifier",
+       "value": "ad09454f5d7d68640d5be916295b68bc2cf46377"
+      },
+      {
+       "critical": false,
+       "name": "authorityKeyIdentifier",
+       "value": "keyid a5a8429399ee3949899dffc1551ad6fcd633ab77"
+      }
+     ],
+     "issuer": "O=Keystile Corpus, CN=alg-mixed-ca2",
+     "key": "EC P-256",
+     "not_after": "2036-01-01T00:00:00Z",
+     "not_before": "2026-01-01T00:00:00Z",
+     "path_len": null,
+     "role": "target",
+     "self_issued": false,
+     "serial": "1025",
+     "sha256": "ba60b852ffa337f9415205bd146bd7bb1139929a18f9427a5d36cf2cce91bd4b",
+     "signature": "Ed25519",
+     "state": {
+      "explicit_policy": 1,
+      "inhibit_any_policy": 2,
+      "max_path_length": 1,
+      "policy_mapping": 2
+     },
+     "subject": "O=Keystile Corpus, CN=alg-mixed-leaf",
+     "tree_after": null,
+     "version": 3
+    }
+   ],
+   "policy_tree": null,
+   "text": "RSA root, P-384 CA, Ed25519 CA and a P-256 leaf: each signature is checked with the issuer's kind of key.",
+   "title": "Four algorithms in one path",
+   "user_policies": []
+  }
+ ]
+}

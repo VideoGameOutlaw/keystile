@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-15]
+        python: ["3.12", "3.13", "3.14"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests and corpus replay
+        run: python -m unittest discover -s tests -t . -v
+      - name: Command line
+        run: |
+          python -m keystile show corpus/certs/nc-ca-ip.pem
+          python -m keystile verify --roots corpus/certs/pol-root.pem --untrusted corpus/certs/pol-ca-p1.pem --at 2027-01-01T00:00:00Z corpus/certs/pol-leaf-p1.pem
+      - name: Page data is current
+        run: python tools/export_examples.py --check
+      - name: No third-party imports
+        run: python tools/check_stdlib_only.py
+
+  page:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.18"
+      - name: Install Playwright
+        run: |
+          npm install --no-save playwright@1.65.0
+          npx playwright install --with-deps chromium
+      - name: Check the page at 375 and 1280 px
+        run: node tools/page-check.cjs

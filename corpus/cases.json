@@ -1,0 +1,3186 @@
+[
+ {
+  "id": "alg-rsa-sha256-ok",
+  "about": "three-certificate chain signed with rsa-sha256",
+  "target": "alg-rsa-sha256-leaf",
+  "roots": [
+   "alg-rsa-sha256-root"
+  ],
+  "untrusted": [
+   "alg-rsa-sha256-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-rsa-sha256-tampered",
+  "about": "rsa-sha256 leaf with one signature bit flipped",
+  "target": "alg-rsa-sha256-leaf-tampered",
+  "roots": [
+   "alg-rsa-sha256-root"
+  ],
+  "untrusted": [
+   "alg-rsa-sha256-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-rsa-sha256-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-rsa-sha256-leaf",
+  "roots": [
+   "alg-rsa-sha256-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-rsa-sha384-ok",
+  "about": "three-certificate chain signed with rsa-sha384",
+  "target": "alg-rsa-sha384-leaf",
+  "roots": [
+   "alg-rsa-sha384-root"
+  ],
+  "untrusted": [
+   "alg-rsa-sha384-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-rsa-sha384-tampered",
+  "about": "rsa-sha384 leaf with one signature bit flipped",
+  "target": "alg-rsa-sha384-leaf-tampered",
+  "roots": [
+   "alg-rsa-sha384-root"
+  ],
+  "untrusted": [
+   "alg-rsa-sha384-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-rsa-sha384-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-rsa-sha384-leaf",
+  "roots": [
+   "alg-rsa-sha384-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-rsa-sha512-ok",
+  "about": "three-certificate chain signed with rsa-sha512",
+  "target": "alg-rsa-sha512-leaf",
+  "roots": [
+   "alg-rsa-sha512-root"
+  ],
+  "untrusted": [
+   "alg-rsa-sha512-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-rsa-sha512-tampered",
+  "about": "rsa-sha512 leaf with one signature bit flipped",
+  "target": "alg-rsa-sha512-leaf-tampered",
+  "roots": [
+   "alg-rsa-sha512-root"
+  ],
+  "untrusted": [
+   "alg-rsa-sha512-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-rsa-sha512-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-rsa-sha512-leaf",
+  "roots": [
+   "alg-rsa-sha512-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-pss-sha256-ok",
+  "about": "three-certificate chain signed with pss-sha256",
+  "target": "alg-pss-sha256-leaf",
+  "roots": [
+   "alg-pss-sha256-root"
+  ],
+  "untrusted": [
+   "alg-pss-sha256-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-pss-sha256-tampered",
+  "about": "pss-sha256 leaf with one signature bit flipped",
+  "target": "alg-pss-sha256-leaf-tampered",
+  "roots": [
+   "alg-pss-sha256-root"
+  ],
+  "untrusted": [
+   "alg-pss-sha256-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-pss-sha256-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-pss-sha256-leaf",
+  "roots": [
+   "alg-pss-sha256-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-pss-sha384-ok",
+  "about": "three-certificate chain signed with pss-sha384",
+  "target": "alg-pss-sha384-leaf",
+  "roots": [
+   "alg-pss-sha384-root"
+  ],
+  "untrusted": [
+   "alg-pss-sha384-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-pss-sha384-tampered",
+  "about": "pss-sha384 leaf with one signature bit flipped",
+  "target": "alg-pss-sha384-leaf-tampered",
+  "roots": [
+   "alg-pss-sha384-root"
+  ],
+  "untrusted": [
+   "alg-pss-sha384-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-pss-sha384-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-pss-sha384-leaf",
+  "roots": [
+   "alg-pss-sha384-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-pss-sha512-ok",
+  "about": "three-certificate chain signed with pss-sha512",
+  "target": "alg-pss-sha512-leaf",
+  "roots": [
+   "alg-pss-sha512-root"
+  ],
+  "untrusted": [
+   "alg-pss-sha512-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-pss-sha512-tampered",
+  "about": "pss-sha512 leaf with one signature bit flipped",
+  "target": "alg-pss-sha512-leaf-tampered",
+  "roots": [
+   "alg-pss-sha512-root"
+  ],
+  "untrusted": [
+   "alg-pss-sha512-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-pss-sha512-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-pss-sha512-leaf",
+  "roots": [
+   "alg-pss-sha512-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p256-sha256-ok",
+  "about": "three-certificate chain signed with p256-sha256",
+  "target": "alg-p256-sha256-leaf",
+  "roots": [
+   "alg-p256-sha256-root"
+  ],
+  "untrusted": [
+   "alg-p256-sha256-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p256-sha256-tampered",
+  "about": "p256-sha256 leaf with one signature bit flipped",
+  "target": "alg-p256-sha256-leaf-tampered",
+  "roots": [
+   "alg-p256-sha256-root"
+  ],
+  "untrusted": [
+   "alg-p256-sha256-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p256-sha256-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-p256-sha256-leaf",
+  "roots": [
+   "alg-p256-sha256-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p256-sha512-ok",
+  "about": "three-certificate chain signed with p256-sha512",
+  "target": "alg-p256-sha512-leaf",
+  "roots": [
+   "alg-p256-sha512-root"
+  ],
+  "untrusted": [
+   "alg-p256-sha512-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p256-sha512-tampered",
+  "about": "p256-sha512 leaf with one signature bit flipped",
+  "target": "alg-p256-sha512-leaf-tampered",
+  "roots": [
+   "alg-p256-sha512-root"
+  ],
+  "untrusted": [
+   "alg-p256-sha512-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p256-sha512-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-p256-sha512-leaf",
+  "roots": [
+   "alg-p256-sha512-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p384-sha384-ok",
+  "about": "three-certificate chain signed with p384-sha384",
+  "target": "alg-p384-sha384-leaf",
+  "roots": [
+   "alg-p384-sha384-root"
+  ],
+  "untrusted": [
+   "alg-p384-sha384-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p384-sha384-tampered",
+  "about": "p384-sha384 leaf with one signature bit flipped",
+  "target": "alg-p384-sha384-leaf-tampered",
+  "roots": [
+   "alg-p384-sha384-root"
+  ],
+  "untrusted": [
+   "alg-p384-sha384-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p384-sha384-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-p384-sha384-leaf",
+  "roots": [
+   "alg-p384-sha384-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p384-sha256-ok",
+  "about": "three-certificate chain signed with p384-sha256",
+  "target": "alg-p384-sha256-leaf",
+  "roots": [
+   "alg-p384-sha256-root"
+  ],
+  "untrusted": [
+   "alg-p384-sha256-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p384-sha256-tampered",
+  "about": "p384-sha256 leaf with one signature bit flipped",
+  "target": "alg-p384-sha256-leaf-tampered",
+  "roots": [
+   "alg-p384-sha256-root"
+  ],
+  "untrusted": [
+   "alg-p384-sha256-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-p384-sha256-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-p384-sha256-leaf",
+  "roots": [
+   "alg-p384-sha256-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-ed25519-ok",
+  "about": "three-certificate chain signed with ed25519",
+  "target": "alg-ed25519-leaf",
+  "roots": [
+   "alg-ed25519-root"
+  ],
+  "untrusted": [
+   "alg-ed25519-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-ed25519-tampered",
+  "about": "ed25519 leaf with one signature bit flipped",
+  "target": "alg-ed25519-leaf-tampered",
+  "roots": [
+   "alg-ed25519-root"
+  ],
+  "untrusted": [
+   "alg-ed25519-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-ed25519-no-intermediate",
+  "about": "intermediate not supplied",
+  "target": "alg-ed25519-leaf",
+  "roots": [
+   "alg-ed25519-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-mixed-ok",
+  "about": "RSA root, P-384 CA, Ed25519 CA, P-256 leaf",
+  "target": "alg-mixed-leaf",
+  "roots": [
+   "alg-mixed-root"
+  ],
+  "untrusted": [
+   "alg-mixed-ca2",
+   "alg-mixed-ca1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "alg-mixed-missing-link",
+  "about": "one of two intermediates missing",
+  "target": "alg-mixed-leaf",
+  "roots": [
+   "alg-mixed-root"
+  ],
+  "untrusted": [
+   "alg-mixed-ca2"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "val-expired",
+  "about": "leaf expired before the validation time",
+  "target": "val-leaf-expired",
+  "roots": [
+   "val-root"
+  ],
+  "untrusted": [
+   "val-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "val-expired-earlier",
+  "about": "same leaf checked while it was valid",
+  "target": "val-leaf-expired",
+  "roots": [
+   "val-root"
+  ],
+  "untrusted": [
+   "val-ca"
+  ],
+  "crls": [],
+  "at": 1772323200,
+  "flags": {}
+ },
+ {
+  "id": "val-not-after-instant",
+  "about": "validation time equal to notAfter",
+  "target": "val-leaf-expired",
+  "roots": [
+   "val-root"
+  ],
+  "untrusted": [
+   "val-ca"
+  ],
+  "crls": [],
+  "at": 1780272000,
+  "flags": {}
+ },
+ {
+  "id": "val-not-after-plus-one",
+  "about": "one second after notAfter",
+  "target": "val-leaf-expired",
+  "roots": [
+   "val-root"
+  ],
+  "untrusted": [
+   "val-ca"
+  ],
+  "crls": [],
+  "at": 1780272001,
+  "flags": {}
+ },
+ {
+  "id": "val-future",
+  "about": "leaf not yet valid",
+  "target": "val-leaf-future",
+  "roots": [
+   "val-root"
+  ],
+  "untrusted": [
+   "val-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "val-not-before-instant",
+  "about": "validation time equal to notBefore",
+  "target": "val-leaf-future",
+  "roots": [
+   "val-root"
+  ],
+  "untrusted": [
+   "val-ca"
+  ],
+  "crls": [],
+  "at": 1830297600,
+  "flags": {}
+ },
+ {
+  "id": "val-generalizedtime",
+  "about": "notAfter in 2051 uses GeneralizedTime",
+  "target": "val-leaf-2051",
+  "roots": [
+   "val-root"
+  ],
+  "untrusted": [
+   "val-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "val-all-expired",
+  "about": "validation time after every notAfter",
+  "target": "val-leaf-2051",
+  "roots": [
+   "val-root"
+  ],
+  "untrusted": [
+   "val-ca"
+  ],
+  "crls": [],
+  "at": 2208988800,
+  "flags": {}
+ },
+ {
+  "id": "val-ca-expired",
+  "about": "intermediate expired",
+  "target": "val-leaf-under-expired-ca",
+  "roots": [
+   "val-root"
+  ],
+  "untrusted": [
+   "val-ca-expired"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "val-root-expired",
+  "about": "trust anchor certificate expired",
+  "target": "val-leaf-under-expired-root",
+  "roots": [
+   "val-root-expired"
+  ],
+  "untrusted": [
+   "val-ca-under-expired-root"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-direct",
+  "about": "leaf issued directly by the root",
+  "target": "bc-leaf-direct",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-root-is-target",
+  "about": "the target is the trusted root itself",
+  "target": "bc-root",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-wrong-root",
+  "about": "chain ends at a root that is not trusted",
+  "target": "bc-leaf-direct",
+  "roots": [
+   "bc-other-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-root-untrusted-in-pool",
+  "about": "the real root is only in the untrusted pool",
+  "target": "bc-leaf-direct",
+  "roots": [
+   "bc-other-root"
+  ],
+  "untrusted": [
+   "bc-root"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-no-basic-constraints",
+  "about": "issuer lacks basicConstraints",
+  "target": "bc-leaf-nobc",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "bc-ca-nobc"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-ca-false",
+  "about": "issuer has cA FALSE",
+  "target": "bc-leaf-cafalse",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "bc-ca-false"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-no-keycertsign",
+  "about": "issuer key usage lacks keyCertSign",
+  "target": "bc-leaf-noku",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "bc-ca-noku"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-no-keyusage-ext",
+  "about": "issuer has no keyUsage extension at all",
+  "target": "bc-leaf-nokuext",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "bc-ca-nokuext"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-bare-intermediate",
+  "about": "intermediate with key identifiers as its only extensions",
+  "target": "bc-leaf-bare-ca",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "bc-ca-bare"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "bc-bare-root",
+  "about": "self-signed trust anchor certificate without basicConstraints",
+  "target": "bc-leaf-bare-root",
+  "roots": [
+   "bc-root-bare"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pl-root0-leaf",
+  "about": "root pathLen 0, leaf directly below",
+  "target": "pl-leaf-a",
+  "roots": [
+   "pl-root0"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pl-root0-ca",
+  "about": "root pathLen 0 but an intermediate follows",
+  "target": "pl-leaf-b",
+  "roots": [
+   "pl-root0"
+  ],
+  "untrusted": [
+   "pl-ca-a"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pl-ca0-leaf",
+  "about": "intermediate pathLen 0, leaf below",
+  "target": "pl-leaf-c",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "pl-ca0"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pl-ca0-sub",
+  "about": "intermediate pathLen 0 with a CA below it",
+  "target": "pl-leaf-d",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "pl-sub-under-ca0",
+   "pl-ca0"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pl-ca1-one-sub",
+  "about": "pathLen 1 with one CA below",
+  "target": "pl-leaf-e",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "pl-ca1",
+   "pl-sub1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pl-ca1-two-subs",
+  "about": "pathLen 1 with two CAs below",
+  "target": "pl-leaf-f",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "pl-sub2",
+   "pl-ca1",
+   "pl-sub1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pl-self-issued",
+  "about": "self-issued key rollover certificate does not count against pathLen",
+  "target": "pl-leaf-g",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "pl-ca0-rolled",
+   "pl-ca0"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "ext-unknown-critical-leaf",
+  "about": "leaf has an unknown critical extension",
+  "target": "ext-leaf-critical",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "ext-unknown-noncritical-leaf",
+  "about": "leaf has an unknown non-critical extension",
+  "target": "ext-leaf-noncritical",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "ext-unknown-critical-ca",
+  "about": "intermediate has an unknown critical extension",
+  "target": "ext-leaf-under-critical",
+  "roots": [
+   "bc-root"
+  ],
+  "untrusted": [
+   "ext-ca-critical"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "eku-server-as-sslserver",
+  "about": "leaf with EKU 'server' checked for sslserver",
+  "target": "eku-leaf-server",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslserver"
+  }
+ },
+ {
+  "id": "eku-server-as-sslclient",
+  "about": "leaf with EKU 'server' checked for sslclient",
+  "target": "eku-leaf-server",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslclient"
+  }
+ },
+ {
+  "id": "eku-client-as-sslserver",
+  "about": "leaf with EKU 'client' checked for sslserver",
+  "target": "eku-leaf-client",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslserver"
+  }
+ },
+ {
+  "id": "eku-client-as-sslclient",
+  "about": "leaf with EKU 'client' checked for sslclient",
+  "target": "eku-leaf-client",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslclient"
+  }
+ },
+ {
+  "id": "eku-both-as-sslserver",
+  "about": "leaf with EKU 'both' checked for sslserver",
+  "target": "eku-leaf-both",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslserver"
+  }
+ },
+ {
+  "id": "eku-both-as-sslclient",
+  "about": "leaf with EKU 'both' checked for sslclient",
+  "target": "eku-leaf-both",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslclient"
+  }
+ },
+ {
+  "id": "eku-none-as-sslserver",
+  "about": "leaf with EKU 'none' checked for sslserver",
+  "target": "eku-leaf-none",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslserver"
+  }
+ },
+ {
+  "id": "eku-none-as-sslclient",
+  "about": "leaf with EKU 'none' checked for sslclient",
+  "target": "eku-leaf-none",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslclient"
+  }
+ },
+ {
+  "id": "eku-client-no-purpose",
+  "about": "clientAuth leaf with no purpose requested",
+  "target": "eku-leaf-client",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "eku-any-as-sslserver",
+  "about": "leaf with only anyExtendedKeyUsage",
+  "target": "eku-leaf-any",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslserver"
+  }
+ },
+ {
+  "id": "eku-keyusage-mismatch",
+  "about": "serverAuth leaf whose keyUsage only allows cRLSign",
+  "target": "eku-leaf-server-certsign",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslserver"
+  }
+ },
+ {
+  "id": "eku-ca-restricts",
+  "about": "CA carries EKU clientAuth only, leaf wants serverAuth",
+  "target": "eku-leaf-under-clientonly",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca-clientonly"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslserver"
+  }
+ },
+ {
+  "id": "eku-ca-restricts-no-purpose",
+  "about": "same chain with no purpose requested",
+  "target": "eku-leaf-under-clientonly",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca-clientonly"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "eku-ca-any-as-sslserver",
+  "about": "CA carries only anyExtendedKeyUsage, leaf has serverAuth",
+  "target": "eku-leaf-under-any-ca",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca-any"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "purpose": "sslserver"
+  }
+ },
+ {
+  "id": "eku-ca-any-no-purpose",
+  "about": "same chain with no purpose requested",
+  "target": "eku-leaf-under-any-ca",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca-any"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "eku-any-no-purpose",
+  "about": "leaf with only anyExtendedKeyUsage, no purpose requested",
+  "target": "eku-leaf-any",
+  "roots": [
+   "eku-root"
+  ],
+  "untrusted": [
+   "eku-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-www",
+  "about": "permitted example.com, excluded bad.example.com; SAN DNS:www.example.com",
+  "target": "nc-leaf-dns-www",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-apex",
+  "about": "permitted example.com, excluded bad.example.com; SAN DNS:example.com",
+  "target": "nc-leaf-dns-apex",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-upper",
+  "about": "permitted example.com, excluded bad.example.com; SAN DNS:WWW.Example.COM",
+  "target": "nc-leaf-dns-upper",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-org",
+  "about": "permitted example.com, excluded bad.example.com; SAN DNS:www.example.org",
+  "target": "nc-leaf-dns-org",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-excluded",
+  "about": "permitted example.com, excluded bad.example.com; SAN DNS:x.bad.example.com",
+  "target": "nc-leaf-dns-excluded",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-suffix-trap",
+  "about": "permitted example.com, excluded bad.example.com; SAN DNS:notexample.com",
+  "target": "nc-leaf-dns-suffix-trap",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-two-names",
+  "about": "permitted example.com, excluded bad.example.com; SAN DNS:a.example.com,DNS:b.example.net",
+  "target": "nc-leaf-dns-two-names",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-ip-unconstrained",
+  "about": "permitted example.com, excluded bad.example.com; SAN IP:192.0.2.7",
+  "target": "nc-leaf-dns-ip-unconstrained",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-cn-only",
+  "about": "no SAN; the CN looks like a host name outside the permitted subtree",
+  "target": "nc-leaf-dns-cn",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-cn-inside",
+  "about": "no SAN; the CN looks like a host name inside the permitted subtree",
+  "target": "nc-leaf-dns-cn-in",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-cn-excluded",
+  "about": "no SAN; the CN looks like a host name inside the excluded subtree",
+  "target": "nc-leaf-dns-cn-bad",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-cn-not-a-host",
+  "about": "no SAN; the CN has a space and is not a host name",
+  "target": "nc-leaf-dns-cn-text",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-cn-outside-with-san",
+  "about": "SAN is permitted but the CN is a host name outside the subtree",
+  "target": "nc-leaf-dns-cn-san",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-wildcard-over-excluded",
+  "about": "wildcard SAN *.example.com also matches the excluded bad.example.com",
+  "target": "nc-leaf-dns-wild",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dns-wildcard-clear",
+  "about": "wildcard SAN *.ok.example.com cannot match an excluded name",
+  "target": "nc-leaf-dns-wild-ok",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dot-sub",
+  "about": "permitted .example.com; SAN a.example.com",
+  "target": "nc-leaf-dot-sub",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dot"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dot-apex",
+  "about": "permitted .example.com; SAN example.com",
+  "target": "nc-leaf-dot-apex",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dot"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-ip-inside",
+  "about": "permitted 10.1.0.0/16, excluded 10.1.2.0/24; SAN IP:10.1.1.1",
+  "target": "nc-leaf-ip-inside",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-ip"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-ip-excluded",
+  "about": "permitted 10.1.0.0/16, excluded 10.1.2.0/24; SAN IP:10.1.2.3",
+  "target": "nc-leaf-ip-excluded",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-ip"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-ip-outside",
+  "about": "permitted 10.1.0.0/16, excluded 10.1.2.0/24; SAN IP:192.168.0.1",
+  "target": "nc-leaf-ip-outside",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-ip"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-ip-v6",
+  "about": "permitted 10.1.0.0/16, excluded 10.1.2.0/24; SAN IP:2001:db8::1",
+  "target": "nc-leaf-ip-v6",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-ip"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-ip6-inside",
+  "about": "permitted 2001:db8::/32",
+  "target": "nc-leaf-ip6-in",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-ip6"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-ip6-outside",
+  "about": "permitted 2001:db8::/32",
+  "target": "nc-leaf-ip6-out",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-ip6"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-email-host",
+  "about": "permitted host example.com",
+  "target": "nc-leaf-mail-ok",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-email"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-email-subdomain",
+  "about": "host constraint does not cover subdomains",
+  "target": "nc-leaf-mail-sub",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-email"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-email-in-subject",
+  "about": "legacy emailAddress attribute in the subject is constrained too",
+  "target": "nc-leaf-mail-dn",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-email"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-email-dot-sub",
+  "about": "permitted .example.com",
+  "target": "nc-leaf-maildot-sub",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-email-dot"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-email-dot-apex",
+  "about": "permitted .example.com does not cover the domain itself",
+  "target": "nc-leaf-maildot-apex",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-email-dot"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-email-box-excluded",
+  "about": "one mailbox excluded",
+  "target": "nc-leaf-box-boss",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-email-box"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-email-box-other",
+  "about": "another mailbox on the same host",
+  "target": "nc-leaf-box-other",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-email-box"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-uri-inside",
+  "about": "permitted URI host .example.com",
+  "target": "nc-leaf-uri-in",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-uri"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-uri-outside",
+  "about": "permitted URI host .example.com",
+  "target": "nc-leaf-uri-out",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-uri"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dn-inside",
+  "about": "subject inside the permitted directory subtree",
+  "target": "nc-leaf-dn-ok",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dn"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dn-case",
+  "about": "directory names compare without regard to case and extra spaces",
+  "target": "nc-leaf-dn-case",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dn"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dn-outside",
+  "about": "subject outside the permitted directory subtree",
+  "target": "nc-leaf-dn-out",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dn"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-dn-excluded",
+  "about": "subject inside the excluded directory subtree",
+  "target": "nc-leaf-dn-excl",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dn"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-self-issued-exempt",
+  "about": "self-issued intermediate is exempt from name constraints",
+  "target": "nc-leaf-dn-rolled",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-ca-dn-rolled",
+   "nc-ca-dn"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-nested-inside",
+  "about": "two CAs narrow the DNS subtree; name inside both",
+  "target": "nc-leaf-nested-in",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-sub-narrow",
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-nested-outer-only",
+  "about": "name inside the outer subtree but outside the inner one",
+  "target": "nc-leaf-nested-out",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-sub-narrow",
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-nested-disjoint",
+  "about": "permitted subtrees of two CAs do not intersect",
+  "target": "nc-leaf-nested-disjoint",
+  "roots": [
+   "nc-root"
+  ],
+  "untrusted": [
+   "nc-sub-disjoint",
+   "nc-ca-dns"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-root-inside",
+  "about": "constraints on the trust anchor certificate; name inside",
+  "target": "nc-leaf-root-in",
+  "roots": [
+   "nc-root-constrained"
+  ],
+  "untrusted": [
+   "nc-ca-under-constrained-root"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "nc-root-outside",
+  "about": "constraints on the trust anchor certificate; name outside",
+  "target": "nc-leaf-root-out",
+  "roots": [
+   "nc-root-constrained"
+  ],
+  "untrusted": [
+   "nc-ca-under-constrained-root"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-plain",
+  "about": "P1 in CA and leaf, no policy flags",
+  "target": "pol-leaf-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-p1-explicit",
+  "about": "user policy P1, explicit",
+  "target": "pol-leaf-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-p2-explicit",
+  "about": "user policy P2 is not in the path",
+  "target": "pol-leaf-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.2"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-p2-not-explicit",
+  "about": "user policy P2, but no explicit policy required",
+  "target": "pol-leaf-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.2"
+   ]
+  }
+ },
+ {
+  "id": "pol-explicit-any-user",
+  "about": "explicit policy with user set any-policy",
+  "target": "pol-leaf-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-two-user-policies",
+  "about": "user set {P2, P1}",
+  "target": "pol-leaf-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.2",
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-qualifier",
+  "about": "leaf policy with a CPS qualifier",
+  "target": "pol-leaf-qualifier",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-leaf-outside-ca",
+  "about": "leaf asserts P2, CA only P1",
+  "target": "pol-leaf-p2-under-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-leaf-outside-ca-lax",
+  "about": "same chain, no explicit policy",
+  "target": "pol-leaf-p2-under-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-ca-without-policies",
+  "about": "CA has no policies, explicit required",
+  "target": "pol-leaf-under-none",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-none"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-ca-without-policies-lax",
+  "about": "CA has no policies, nothing required",
+  "target": "pol-leaf-under-none",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-none"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-require-explicit-ok",
+  "about": "requireExplicitPolicy 0, leaf has P1",
+  "target": "pol-leaf-req0-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-req0"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-require-explicit-wrong",
+  "about": "requireExplicitPolicy 0, leaf has P2",
+  "target": "pol-leaf-req0-p2",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-req0"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-require-explicit-none",
+  "about": "requireExplicitPolicy 0, leaf has no policies",
+  "target": "pol-leaf-req0-none",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-req0"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-require-skip2-short",
+  "about": "requireExplicitPolicy 2, one certificate below",
+  "target": "pol-leaf-req2",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-req2"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-require-skip2-long",
+  "about": "requireExplicitPolicy 2, two certificates below",
+  "target": "pol-leaf-req2-long",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-req2",
+   "pol-ca-req2"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-leaf-requires-explicit",
+  "about": "the leaf itself carries requireExplicitPolicy 0",
+  "target": "pol-leaf-own-req0",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-none"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pol-any-explicit",
+  "about": "CA asserts anyPolicy, leaf P1",
+  "target": "pol-leaf-under-any",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-any"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-any-inhibited",
+  "about": "same chain with inhibit-any-policy",
+  "target": "pol-leaf-under-any",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-any"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true,
+   "inhibit_any": true
+  }
+ },
+ {
+  "id": "pol-leaf-any",
+  "about": "leaf asserts anyPolicy under a P1 CA",
+  "target": "pol-leaf-any-under-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-leaf-any-inhibited",
+  "about": "same with inhibit-any-policy",
+  "target": "pol-leaf-any-under-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true,
+   "inhibit_any": true
+  }
+ },
+ {
+  "id": "pol-leaf-any-user-p2",
+  "about": "leaf anyPolicy under P1, user wants P2",
+  "target": "pol-leaf-any-under-p1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-p1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.2"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-inhibit-any-ext-0",
+  "about": "inhibitAnyPolicy 0, then a CA asserting anyPolicy",
+  "target": "pol-leaf-inhibit0",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-any-under-inhibit0",
+   "pol-ca-inhibit0"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-inhibit-any-ext-1",
+  "about": "inhibitAnyPolicy 1, then a CA asserting anyPolicy",
+  "target": "pol-leaf-inhibit1",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-any-under-inhibit1",
+   "pol-ca-inhibit1"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-inhibit-any-self-issued",
+  "about": "anyPolicy in a self-issued CA certificate survives inhibitAnyPolicy 0",
+  "target": "pol-leaf-inhibit0-rolled",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-ca-inhibit0-rolled",
+   "pol-ca-inhibit0"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-map-user-p1",
+  "about": "P1 mapped to P2; user asks for P1",
+  "target": "pol-leaf-p2",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p2",
+   "pol-ca-map"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-map-user-p2",
+  "about": "P1 mapped to P2; user asks for the subject-domain P2",
+  "target": "pol-leaf-p2",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p2",
+   "pol-ca-map"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.2"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-map-inhibited",
+  "about": "same chain with inhibit-policy-mapping",
+  "target": "pol-leaf-p2",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p2",
+   "pol-ca-map"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true,
+   "inhibit_map": true
+  }
+ },
+ {
+  "id": "pol-map-inhibited-lax",
+  "about": "mapping inhibited but no explicit policy required",
+  "target": "pol-leaf-p2",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p2",
+   "pol-ca-map"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "inhibit_map": true
+  }
+ },
+ {
+  "id": "pol-map-unmapped-below",
+  "about": "after mapping P1 to P2 the CA below still asserts P1",
+  "target": "pol-leaf-p1-after-map",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p1-after-map",
+   "pol-ca-map"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-inhibit-mapping-ext",
+  "about": "inhibitPolicyMapping 0 above a mapping CA",
+  "target": "pol-leaf-p2-b",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p2-b",
+   "pol-ca-map-under-inhmap",
+   "pol-ca-inhmap0"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-map-from-any",
+  "about": "mapping in a CA that asserts only anyPolicy",
+  "target": "pol-leaf-p2-c",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p2-c",
+   "pol-ca-any-map"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-map-from-any-user-p2",
+  "about": "same chain, user asks for P2",
+  "target": "pol-leaf-p2-c",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p2-c",
+   "pol-ca-any-map"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.2"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-map-from-any-inhibit-any",
+  "about": "same chain as pol-map-from-any, anyPolicy inhibited from the start",
+  "target": "pol-leaf-p2-c",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p2-c",
+   "pol-ca-any-map"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true,
+   "inhibit_any": true
+  }
+ },
+ {
+  "id": "pol-map-two-targets",
+  "about": "P1 mapped to both P2 and P3; leaf has P3",
+  "target": "pol-leaf-p3",
+  "roots": [
+   "pol-root"
+  ],
+  "untrusted": [
+   "pol-sub-p2p3",
+   "pol-ca-map-multi"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "pol-anchor-policies-ignored",
+  "about": "policies in the trust anchor certificate do not constrain the path",
+  "target": "pol-leaf-under-policy-root",
+  "roots": [
+   "pol-root-with-policy"
+  ],
+  "untrusted": [
+   "pol-ca-under-policy-root"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "policy": [
+    "1.3.6.1.4.1.55555.1.1"
+   ],
+   "explicit_policy": true
+  }
+ },
+ {
+  "id": "crl-good",
+  "about": "leaf not on the CRL",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-revoked-keyCompromise",
+  "about": "leaf revoked, reason keyCompromise",
+  "target": "crl-leaf-keyCompromise",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-revoked-superseded",
+  "about": "leaf revoked, reason superseded",
+  "target": "crl-leaf-superseded",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-revoked-certificateHold",
+  "about": "leaf revoked, reason certificateHold",
+  "target": "crl-leaf-certificateHold",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-revoked-cessationOfOperation",
+  "about": "leaf revoked, reason cessationOfOperation",
+  "target": "crl-leaf-cessationOfOperation",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-revoked-affiliationChanged",
+  "about": "leaf revoked, reason affiliationChanged",
+  "target": "crl-leaf-affiliationChanged",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-revoked-unspecified",
+  "about": "leaf revoked, reason absent",
+  "target": "crl-leaf-unspecified",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-revoked-not-checked",
+  "about": "revoked leaf, revocation checking off",
+  "target": "crl-leaf-keyCompromise",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "crl-missing",
+  "about": "no CRL supplied",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-wrong-issuer",
+  "about": "only another issuer's CRL supplied",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-root-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-chain-missing-ca-crl",
+  "about": "check whole chain, CRL for the CA missing",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "chain"
+  }
+ },
+ {
+  "id": "crl-chain-good",
+  "about": "check whole chain, both CRLs supplied",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl",
+   "crl-root-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "chain"
+  }
+ },
+ {
+  "id": "crl-ca-revoked-leaf-only",
+  "about": "CA revoked, only the leaf is checked",
+  "target": "crl-leaf-under-revoked-ca",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca-revoked"
+  ],
+  "crls": [
+   "crl-ca-revoked-list.crl",
+   "crl-root-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-ca-revoked-chain",
+  "about": "CA revoked, whole chain checked",
+  "target": "crl-leaf-under-revoked-ca",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca-revoked"
+  ],
+  "crls": [
+   "crl-ca-revoked-list.crl",
+   "crl-root-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "chain"
+  }
+ },
+ {
+  "id": "crl-expired",
+  "about": "validation time after nextUpdate",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1814400000,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-not-yet-valid",
+  "about": "validation time before thisUpdate",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1794700800,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-next-update-instant",
+  "about": "validation time equal to nextUpdate",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1811808000,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-next-update-minus-one",
+  "about": "one second before nextUpdate",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1811807999,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-this-update-instant",
+  "about": "validation time equal to thisUpdate",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl"
+  ],
+  "at": 1796083200,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-bad-signature",
+  "about": "CRL with one signature bit flipped",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list-tampered.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-unknown-critical-ext",
+  "about": "CRL with an unknown critical extension",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-critical.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-idp-onlyuser-leaf",
+  "about": "CRL limited to end-entity certificates, checking a leaf",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-onlyuser.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-idp-onlyca-leaf",
+  "about": "CRL limited to CA certificates, checking a leaf",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-onlyca.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-idp-onlyuser-ca",
+  "about": "root CRL limited to end-entity certificates, checking the CA",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-list.crl",
+   "crl-root-onlyuser.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "chain"
+  }
+ },
+ {
+  "id": "crl-idp-some-reasons",
+  "about": "CRL covering only keyCompromise",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-somereasons.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-idp-dp-match",
+  "about": "CRL distribution point matches the certificate",
+  "target": "crl-leaf-dp",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-dp.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-idp-dp-mismatch",
+  "about": "certificate names a different distribution point",
+  "target": "crl-leaf-other-dp",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-dp.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-idp-dp-absent",
+  "about": "certificate has no distribution point, CRL is scoped to one",
+  "target": "crl-leaf-good",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca"
+  ],
+  "crls": [
+   "crl-ca-dp.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-issuer-lacks-crlsign",
+  "about": "CRL issuer's key usage lacks cRLSign",
+  "target": "crl-leaf-nocrlsign",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca-nocrlsign"
+  ],
+  "crls": [
+   "crl-nocrlsign-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-rsa-revoked",
+  "about": "RSA-signed CRL revoking the leaf",
+  "target": "crl-leaf-rsa",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca-rsa"
+  ],
+  "crls": [
+   "crl-rsa-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "crl-ed25519-good",
+  "about": "Ed25519-signed CRL",
+  "target": "crl-leaf-ed",
+  "roots": [
+   "crl-root"
+  ],
+  "untrusted": [
+   "crl-ca-ed"
+  ],
+  "crls": [
+   "crl-ed-list.crl"
+  ],
+  "at": 1798761600,
+  "flags": {
+   "crl_check": "leaf"
+  }
+ },
+ {
+  "id": "pb-expired-twin-first",
+  "about": "expired and current certificates for the same CA key; expired listed first",
+  "target": "pb-leaf",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-ca-old",
+   "pb-ca-new"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-expired-twin-only",
+  "about": "only the expired CA certificate is available",
+  "target": "pb-leaf",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-ca-old"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-loop",
+  "about": "cross-certificates form a loop B <- C <- B; loop certificate listed first, no backtracking",
+  "target": "pb-leaf-c",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-ca-b-cross",
+   "pb-ca-c",
+   "pb-ca-b"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-loop-only",
+  "about": "only the loop is available, no way out to the root",
+  "target": "pb-leaf-c",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-ca-b-cross",
+   "pb-ca-c"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-two-anchors",
+  "about": "CA cross-certified by two roots; the certificate from the untrusted root is listed first",
+  "target": "pb-leaf-c",
+  "roots": [
+   "pb-root2"
+  ],
+  "untrusted": [
+   "pb-ca-b",
+   "pb-ca-c",
+   "pb-ca-b-by-root2"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-two-anchors-trusted-first",
+  "about": "CA cross-certified by two roots; the certificate from the trusted root is listed first",
+  "target": "pb-leaf-c",
+  "roots": [
+   "pb-root2"
+  ],
+  "untrusted": [
+   "pb-ca-b-by-root2",
+   "pb-ca-c",
+   "pb-ca-b"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-anchor-not-self-signed",
+  "about": "the only trusted certificate is an intermediate",
+  "target": "pb-leaf-c",
+  "roots": [
+   "pb-ca-c"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-anchor-intermediates-and-root",
+  "about": "intermediates and their root are all trusted",
+  "target": "pb-leaf-c",
+  "roots": [
+   "pb-ca-c",
+   "pb-ca-b",
+   "pb-root"
+  ],
+  "untrusted": [],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-leaf-is-anchor",
+  "about": "the target is itself a trusted intermediate; its root is not trusted",
+  "target": "pb-ca-c",
+  "roots": [
+   "pb-ca-c"
+  ],
+  "untrusted": [
+   "pb-ca-b"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-same-name-keyid",
+  "about": "two CAs share a name; key identifiers pick the right one",
+  "target": "pb-leaf-twin",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-twin-a",
+   "pb-twin-b"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-same-name-no-keyid",
+  "about": "two CAs share a name, the leaf has no authorityKeyIdentifier, wrong CA listed first",
+  "target": "pb-leaf-twin-noaki",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-twin-a",
+   "pb-twin-b"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-same-name-no-keyid-right-first",
+  "about": "two CAs share a name, the leaf has no authorityKeyIdentifier, right CA listed first",
+  "target": "pb-leaf-twin-noaki",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-twin-b",
+   "pb-twin-a"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-aki-mismatch",
+  "about": "issuer certificate has the right key but a different subjectKeyIdentifier",
+  "target": "pb-leaf-k",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-ca-k-other-ski"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-aki-issuer-serial-ok",
+  "about": "authorityKeyIdentifier names the issuer certificate by issuer and serial",
+  "target": "pb-leaf-s",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-ca-s"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-aki-issuer-serial-other",
+  "about": "same key under another issuer and serial than the identifier names",
+  "target": "pb-leaf-s",
+  "roots": [
+   "pb-root2"
+  ],
+  "untrusted": [
+   "pb-ca-s-by-root2"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-backtrack",
+  "about": "two certificates for one CA key; the first listed forbids the leaf's name, no backtracking",
+  "target": "pb-leaf-n",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-ca-n-constrained",
+   "pb-ca-n-free"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-backtrack-good-first",
+  "about": "two certificates for one CA key; the unconstrained one is listed first",
+  "target": "pb-leaf-n",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-ca-n-free",
+   "pb-ca-n-constrained"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ },
+ {
+  "id": "pb-backtrack-only-bad",
+  "about": "only the constraining certificate is available",
+  "target": "pb-leaf-n",
+  "roots": [
+   "pb-root"
+  ],
+  "untrusted": [
+   "pb-ca-n-constrained"
+  ],
+  "crls": [],
+  "at": 1798761600,
+  "flags": {}
+ }
+]

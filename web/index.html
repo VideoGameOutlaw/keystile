@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>keystile: certification paths and policy trees</title>
+<meta name="description" content="Validated X.509 certification paths and their RFC 5280 policy trees, drawn from data precomputed by keystile.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>keystile</h1>
+    <p class="lede">An X.509 path validator in plain Python. Each picture below is a certification path that keystile validated, with the RFC 5280 policy tree it built on the way.</p>
+  </header>
+  <div class="tabs" role="tablist" aria-label="Example chains" id="tabs"></div>
+  <section aria-live="polite">
+    <h2 id="title"></h2>
+    <p id="text"></p>
+    <p class="meta" id="meta"></p>
+  </section>
+  <div class="stage">
+    <canvas id="view" role="img" aria-label="Certification path and policy tree"></canvas>
+  </div>
+  <p class="legend" id="legend"></p>
+  <section>
+    <h2>State after each certificate</h2>
+    <div class="scroll">
+      <table id="state" aria-label="Validation state after each certificate">
+        <thead><tr><th scope="col">Certificate</th><th scope="col">explicit_policy</th><th scope="col">policy_mapping</th><th scope="col">inhibit_anyPolicy</th><th scope="col">max_path_length</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+  <section>
+    <h2>Certificate details</h2>
+    <label class="pick">Certificate
+      <select id="pick" aria-label="Certificate"></select>
+    </label>
+    <dl id="detail"></dl>
+  </section>
+  <footer>
+    <p>Everything here was computed ahead of time by the Python library and stored as JSON. The page only draws it. The certificates come from the test corpus and exist only for testing.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

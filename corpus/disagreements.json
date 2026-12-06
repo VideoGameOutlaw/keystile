@@ -1,0 +1,14 @@
+{
+ "nc-dns-cn-outside-with-san": {
+  "direction": "keystile-rejects",
+  "reason": "Stricter than RFC 5280 4.2.1.10, which applies dNSName constraints to subjectAltName only. keystile also applies them to a host-like common name of the target, because software that still matches hosts against the CN (RFC 6125 6.4.4) would otherwise be misled. OpenSSL does this only when the certificate has no dNSName."
+ },
+ "nc-dns-wildcard-over-excluded": {
+  "direction": "keystile-rejects",
+  "reason": "Stricter than RFC 5280 4.2.1.10, which compares names as strings. The wildcard *.example.com is not textually inside the excluded subtree bad.example.com, but it matches that host (RFC 6125 6.4.3), so keystile refuses it. OpenSSL compares the strings and accepts."
+ },
+ "pol-map-from-any-inhibit-any": {
+  "direction": "keystile-rejects",
+  "reason": "RFC 5280 6.1.3 (d)(2): anyPolicy in a certificate is processed only while inhibit_anyPolicy is above zero. With initial-any-policy-inhibit set the CA's anyPolicy is ignored, the policy tree becomes empty, and the required explicit policy cannot be met. OpenSSL turns anyPolicy plus a policy mapping into a node for the mapped policy before it looks at the inhibit flag, and accepts."
+ }
+}
